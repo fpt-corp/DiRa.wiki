@@ -46,6 +46,7 @@ Use terminal and flow steps below
 ##** 2. Beacon_Scan**
 
 ***
+
 Subscribe topic `/beacon` for getting information RSSI and Distance with Kalman filter.
 
 You can combine catkin_make and setcap with 5 step:
