@@ -46,8 +46,9 @@ Use terminal and flow steps below
 ##** 2. Beacon_Scan**
 
 ***
-* Step 1: Subscribe topic `/beacon` for getting information RSSI and Distance with Kalman filter.
-You can combine catkin_make and setcap with x step:
+Subscribe topic `/beacon` for getting information RSSI and Distance with Kalman filter.
+
+You can combine catkin_make and setcap with 5 step:
 * Step 1: cd catkin_ws/
 * Step 2: gedit ~/.bashrc
 * Step 3: copy line code in the end of file : 
