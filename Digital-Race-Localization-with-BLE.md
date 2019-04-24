@@ -5,7 +5,7 @@ The DiRa_Localization is built for check car localization with BLE(Beacon). All 
 
 **_Important_**: _Before use DiRa_Localization please install BlueZ package_
 
-##** 1. Beacon_RSSI**
+## **1. Beacon_RSSI**
 
 ***
 Sample for scan RSSI Beacon
@@ -16,19 +16,19 @@ Scan RSSI all beacon around.
 ### scan_kalman.cpp
 Scan RSSI only one Beacon you chose with Kalman filter
 
-##** 2. Beacon_Scan**
+## **2. Beacon_Scan**
 
 ***
 A ROS package for Beacon Scan.
 
 
 
-#** Running**
+# **Running**
 
 ***
 Use terminal and flow steps below
 
-##** 1. Beacon_RSSI**
+## **1. Beacon_RSSI**
 
 ***
 ### scan_one_beacon.cpp
