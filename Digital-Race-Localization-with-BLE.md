@@ -50,8 +50,8 @@ Use terminal and flow steps below
 Subscribe topic `/beacon` for getting information RSSI and Distance with Kalman filter.
 
 You can combine catkin_make and setcap with 5 step:
-* Step 1: cd catkin_ws/
-* Step 2: gedit ~/.bashrc
+* Step 1: `cd catkin_ws/`
+* Step 2: `gedit ~/.bashrc`
 * Step 3: copy line code in the end of file : 
 `alias build_setcap = ' catkin_make -DCATKIN_WHITELIST_PACKAGES = "beacon_rssi" && sudo setcap 'cap_net_raw,cap_net_admin+eip' ~/catkin_ws/devel/lib/beacon_rssi/beacon_rssi_publisher '`
 * Step 4: `source ~/.bashrc`
