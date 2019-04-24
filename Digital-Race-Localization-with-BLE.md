@@ -43,7 +43,7 @@ Use terminal and flow steps below
 * Step 1: `gcc scan_kalman.cpp -lbluetooth -o scan_kalman`
 * Step 2: `sudo setcap 'cap_net_raw,cap_net_admin+eip' scan_kalman`
 * Step 3: `./scan_kalman`
-##** 2. Beacon_Scan**
+## **2. Beacon_Scan**
 
 ***
 
