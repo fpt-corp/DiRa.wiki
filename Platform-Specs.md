@@ -16,7 +16,24 @@
 ## Sensor Suite
 * High-precision IMU with MPU9250
 * Use camera Astra pro: 1280x720@30fps with range 0.6m - 8m
-* Proximity sensor industy
+* Proximity sensor industry
 ## Computing
+* NVIDIA Pascal™ Architecture GPU
+* 2 Denver 64-bit CPUs + Quad-Core A57 Complex
+* 8 GB L128 bit DDR4 Memory
+* 32 GB eMMC 5.1 Flash Storage
+* Connectivity to 802.11ac Wi-Fi and Bluetooth-Enabled Devices
+* 10/100/1000BASE-T Ethernet
+* Low power
+* DC power supply
+* Dynamically switching power selection between the internal battery and external power
+* Robust fabricated aluminum enclosure protects sensitive electronics from shock
+* Standardized mounting and communication interface to chassis
 ## Software
+* ROS-compatible, the open-source core code
+* Flexible launch system to pair any computer box with any chassis
+* Can remote monitoring
+* Can control the velocity.
 ## Simulation
+* Base from unity
+* Remote and test algorithm with ROS interface
